@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./style.css">
+  <title>Document</title>
+
+</head>
+
+<body>
+
+  <header>Navoiy Kafe</header>
+  <nav>
+    <a href="#milliy">Milliy Taomlar</a>
+    <a href="#fastfood">Fast Food</a>
+    <a href="#shirinlik">Shirinliklar</a>
+    <a href="#ichimlik">Ichimliklar</a>
+  </nav>
+
+  <section id="milliy" class="section">
+    <h2>Milliy Taomlar</h2>
+    <div class="grid">
+      <div class="card"
+        onclick="showModal('Osh','https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzXPrlJGX_NjYcKOA2hp6IhO4ELcjAhTAAfA&s','25 000 so‘m','Katta / O‘rta / Kichik','Guruch, go‘sht, sabzi')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzXPrlJGX_NjYcKOA2hp6IhO4ELcjAhTAAfA&s"
+          alt="Osh">
+        <h3>Osh</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Shashlik','https://uzbekistan.travel/storage/app/uploads/public/5eb/cdd/db2/thumb_825_300_0_0_0_auto.jpg','12 000 so‘m','1 dona / 5 dona','Mol go‘shti, ziravorlar')">
+        <img src="https://uzbekistan.travel/storage/app/uploads/public/5eb/cdd/db2/thumb_825_300_0_0_0_auto.jpg"
+          alt="Shashlik">
+        <h3>Shashlik</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Somsa','https://www.uzbekembassy.in/wp-content/uploads/2024/04/ue-img11.jpg','8 000 so‘m','1 dona','Go‘sht, piyoz, xamir')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjVKPEamkwq0o0ciRAcDs4Wg9GoaRhvNi6eA&s"
+          alt="Somsa">
+        <h3>Somsa</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Lag‘mon','https://lh5.googleusercontent.com/proxy/FNk0HvF3_IqM5xS4Db9Pz2a4Gx7REClEE9df3Yh3k1tlyAZBYqHRM1ZNnGD2IyfA171MPPucrdD9JSaAYmx46SN2GaLlJa83T1rdjOhR2My0MWmPDz_Q0ZdtSMs','20 000 so‘m','Katta / O‘rta','Xamir, go‘sht, sabzavot')">
+        <img
+          src="https://lh5.googleusercontent.com/proxy/FNk0HvF3_IqM5xS4Db9Pz2a4Gx7REClEE9df3Yh3k1tlyAZBYqHRM1ZNnGD2IyfA171MPPucrdD9JSaAYmx46SN2GaLlJa83T1rdjOhR2My0MWmPDz_Q0ZdtSMs"
+          alt="Lag‘mon">
+        <h3>Lag‘mon</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Manti','https://i.ytimg.com/vi/qyD3AX4DlJk/hq720.jpg?sqp=-oaymwEXCK4FEIIDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDFdX3bvJZrNH5LwJgSGQHamD4L1A','18 000 so‘m','5 dona / 10 dona','Go‘sht, xamir, piyoz')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBQMUOcum1tGh2G7teGTPZV0JBnbDHDfpcEA&s"
+          alt="Manti">
+        <h3>Manti</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Norin','https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHAMyADP3IALmTN0Cvf_UfegN53twF8R7XJw&s','22 000 so‘m','Katta / O‘rta','Go‘sht, xamir, ziravorlar')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHAMyADP3IALmTN0Cvf_UfegN53twF8R7XJw&s"
+          alt="Norin">
+        <h3>Norin</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Qozon kabob','https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRElqRlg6aKGxbbx3Qv2FNtQjjl5G163QXJ4Q&s','28 000 so‘m','1 porsiya','Mol go‘shti, kartoshka')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRElqRlg6aKGxbbx3Qv2FNtQjjl5G163QXJ4Q&s"
+          alt="Qozon kabob">
+        <h3>Qozon kabob</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Chuchvara','https://api.cabinet.smart-market.uz/uploads/images/8a8386025fa36e09721ba1aa','17 000 so‘m','1 kosa','Go‘sht, xamir, ziravorlar')">
+        <img src="https://api.cabinet.smart-market.uz/uploads/images/8a8386025fa36e09721ba1aa" alt="Chuchvara">
+        <h3>Chuchvara</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Beshbarmoq','https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE02pw8DJo2SGwkZKpuKSFzoWRpwPwAZIvMg&s','30 000 so‘m','Katta / O‘rta','Go‘sht, xamir, piyoz')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE02pw8DJo2SGwkZKpuKSFzoWRpwPwAZIvMg&s"
+          alt="Beshbarmoq">
+        <h3>Beshbarmoq</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Qovurma lag‘mon','https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc1pzzCTqP2QqLnP7Tccs7GPTkC-v8R8viOA&s','21 000 so‘m','O‘rtacha','Lag‘mon, go‘sht, sabzavot')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc1pzzCTqP2QqLnP7Tccs7GPTkC-v8R8viOA&s"
+          alt="Qovurma Lagmon">
+        <h3>Qovurma Lag‘mon</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Do‘lma','https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdI5-b89NfVNtoNeeHpnHlJIV7W9bv8rN1mg&s','16 000 so‘m','6 dona','Go‘sht, uzum bargi')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdI5-b89NfVNtoNeeHpnHlJIV7W9bv8rN1mg&s"
+          alt="Dolma">
+        <h3>Do‘lma</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Qaynatma','https://zira.uz/wp-content/uploads/2020/08/kai--natma-shurpa.jpg','24 000 so‘m','Katta','Mol go‘shti, ziravorlar')">
+        <img src="https://zira.uz/wp-content/uploads/2020/08/kai--natma-shurpa.jpg" alt="Qaynatma">
+        <h3>Qaynatma</h3>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="fastfood" class="section">
+    <h2>Fast Food</h2>
+    <div class="grid">
+      <div class="card"
+        onclick="showModal('Lavash','https://i5.photo.2gis.com/images/branch/0/30258560048796724_107a.jpg','18 000 so‘m','Katta / O‘rta','Go‘sht, sabzavot, sous')">
+        <img src="https://i5.photo.2gis.com/images/branch/0/30258560048796724_107a.jpg" alt="Lavash">
+        <h3>Lavash</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Donar','https://avatars.mds.yandex.net/i?id=1570c29274f3c12b50128ffc83c6dd38_l-5150989-images-thumbs&n=13','20 000 so‘m','Katta','Go‘sht, salat, sous')">
+        <img src="https://avatars.mds.yandex.net/i?id=1570c29274f3c12b50128ffc83c6dd38_l-5150989-images-thumbs&n=13" alt="Donar">
+        <h3>Donar</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Burger','https://avatars.mds.yandex.net/i?id=d523a483160279ad857f68718a4c5cba600ba7a9-9106994-images-thumbs&n=13','22 000 so‘m','O‘rtacha','Go‘sht, pomidor, salat')">
+        <img src="https://avatars.mds.yandex.net/i?id=d523a483160279ad857f68718a4c5cba600ba7a9-9106994-images-thumbs&n=13" alt="Burger">
+        <h3>Burger</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Hot-Dog','https://avatars.mds.yandex.net/i?id=c1f5c5ecadb431671dba4e36f2e2250f2cd7831e-4575340-images-thumbs&n=13','15 000 so‘m','1 dona','Sosiska, non, sous')">
+        <img src="https://avatars.mds.yandex.net/i?id=c1f5c5ecadb431671dba4e36f2e2250f2cd7831e-4575340-images-thumbs&n=13" alt="Hot-Dog">
+        <h3>Hot-Dog</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Pizza','https://avatars.mds.yandex.net/i?id=b9193745b130ff47b1bacb19a345bd41_l-5279191-images-thumbs&n=13','35 000 so‘m','30 sm','Xamir, pishloq, go‘sht')">
+        <img src="https://avatars.mds.yandex.net/i?id=b9193745b130ff47b1bacb19a345bd41_l-5279191-images-thumbs&n=13" alt="Pizza">
+        <h3>Pizza</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Kartoshka fri','https://avatars.mds.yandex.net/i?id=f8a0070b0e4fd57abcc33148d27e89a21f0515a8-16494489-images-thumbs&n=13','10 000 so‘m','1 porsiya','Kartoshka, tuz')">
+        <img src="https://avatars.mds.yandex.net/i?id=f8a0070b0e4fd57abcc33148d27e89a21f0515a8-16494489-images-thumbs&n=13" alt="Fries">
+        <h3>Kartoshka fri</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Taco','https://www.eatthis.com/wp-content/uploads/sites/4/2022/10/Tacos.jpg?quality=82&strip=all','25 000 so‘m','Katta','Tortilla, go‘sht, sous')">
+        <img src="https://www.eatthis.com/wp-content/uploads/sites/4/2022/10/Tacos.jpg?quality=82&strip=all" alt="Taco">
+        <h3>Taco</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Sandwich','https://avatars.mds.yandex.net/i?id=73e4f1e7be60ededf1a01e54d9e91b4413c1f343-5396308-images-thumbs&n=13','18 000 so‘m','O‘rtacha','Non, go‘sht, salat')">
+        <img src="https://avatars.mds.yandex.net/i?id=73e4f1e7be60ededf1a01e54d9e91b4413c1f343-5396308-images-thumbs&n=13" alt="Sandwich">
+        <h3>Sandwich</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Nuggets','https://avatars.mds.yandex.net/i?id=b50b1f594472779f71a6f8f49737ca812bf9aa10-7066046-images-thumbs&n=13','14 000 so‘m','8 dona','Tovuq go‘shti, panirka')">
+        <img src="https://avatars.mds.yandex.net/i?id=b50b1f594472779f71a6f8f49737ca812bf9aa10-7066046-images-thumbs&n=13" alt="Nuggets">
+        <h3>Nuggets</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Quesadilla','https://avatars.mds.yandex.net/i?id=7a6ccd20634e7fe8c5b09961612a2786a9dbe844-5877286-images-thumbs&n=13','23 000 so‘m','Katta','Tortilla, pishloq, go‘sht')">
+        <img src="https://avatars.mds.yandex.net/i?id=7a6ccd20634e7fe8c5b09961612a2786a9dbe844-5877286-images-thumbs&n=13" alt="Quesadilla">
+        <h3>Quesadilla</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Shawarma','https://avatars.mds.yandex.net/i?id=cb527a209f4273454c8f1817b7757364924e7a1b-16404329-images-thumbs&n=13','19 000 so‘m','Katta','Go‘sht, sabzavot, sous')">
+        <img src="https://avatars.mds.yandex.net/i?id=cb527a209f4273454c8f1817b7757364924e7a1b-16404329-images-thumbs&n=13" alt="Shawarma">
+        <h3>Shawarma</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Onion Rings','https://avatars.mds.yandex.net/i?id=c7d4d70ef1a6335eb7b778812f12d5211cc030f6-12420874-images-thumbs&n=13','12 000 so‘m','1 porsiya','Piyoz, qovurilgan xamir')">
+        <img src="https://avatars.mds.yandex.net/i?id=c7d4d70ef1a6335eb7b778812f12d5211cc030f6-12420874-images-thumbs&n=13" alt="Onion Rings">
+        <h3>Onion Rings</h3>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="shirinlik" class="section">
+    <h2>Shirinliklar</h2>
+    <div class="grid">
+      <div class="card"
+        onclick="showModal('Tort','https://avatars.mds.yandex.net/i?id=4a93c3a0532612287f9a16baf89b3e0bdf9ee979-4854935-images-thumbs&n=13','20 000 so‘m','1 bo‘lak','Xamir, krem, shokolad')">
+        <img src="https://avatars.mds.yandex.net/i?id=4a93c3a0532612287f9a16baf89b3e0bdf9ee979-4854935-images-thumbs&n=13" alt="Tort">
+        <h3>Tort</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Pirog','https://avatars.mds.yandex.net/i?id=d4b4af653d68a40df06c19387914ef20-5496183-images-thumbs&n=13','15 000 so‘m','1 dona','Xamir, meva, krem')">
+        <img src="https://avatars.mds.yandex.net/i?id=d4b4af653d68a40df06c19387914ef20-5496183-images-thumbs&n=13" alt="Pirog">
+        <h3>Pirog</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Donut','https://avatars.mds.yandex.net/i?id=d73cbdb9783f2ea8be6c9ac5cfead8c97509ca13-5869563-images-thumbs&n=13','8 000 so‘m','1 dona','Xamir, shokolad')">
+        <img src="https://avatars.mds.yandex.net/i?id=d73cbdb9783f2ea8be6c9ac5cfead8c97509ca13-5869563-images-thumbs&n=13" alt="Donut">
+        <h3>Ponchik</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Muffin','https://avatars.mds.yandex.net/i?id=f6f0d4530d6098648fa0a70baa13fc88684758dc-5273845-images-thumbs&n=13','9 000 so‘m','1 dona','Xamir, meva, krem')">
+        <img src="https://avatars.mds.yandex.net/i?id=f6f0d4530d6098648fa0a70baa13fc88684758dc-5273845-images-thumbs&n=13" alt="Muffin">
+        <h3>Muffin</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Pahlava','https://avatars.mds.yandex.net/i?id=9d7548f82da1d2249775dd1801b3361673a72c52-6358986-images-thumbs&n=13','12 000 so‘m','1 dona','Yong‘oq, shakar, xamir')">
+        <img src="https://avatars.mds.yandex.net/i?id=9d7548f82da1d2249775dd1801b3361673a72c52-6358986-images-thumbs&n=13" alt="Pahlava">
+        <h3>Pahlava</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Shirin kulcha','https://avatars.mds.yandex.net/i?id=22099c26e5754971450d2835a0e41c282961313b-5519086-images-thumbs&n=13','7 000 so‘m','1 dona','Xamir, shakar, yong‘oq')">
+        <img src="https://avatars.mds.yandex.net/i?id=22099c26e5754971450d2835a0e41c282961313b-5519086-images-thumbs&n=13" alt="Shirin kulcha">
+        <h3>Shirin kulcha</h3>
+      </div>
+      <div class="card"
+        onclick="showModal('Puding','https://avatars.mds.yandex.net/i?id=85e66e6ee2764b354e15211790cfbac867d1812a-9182425-images-thumbs&n=13','10 000 so‘m','1 kosa','Sut, shakar, shokolad')">
+        <img src="https://avatars.mds.yandex.net/i?id=85e66e6ee2764b354e15211790cfbac867d1812a-9182425-images-thumbs&n=13" alt="Puding">
+        <h3>Puding</h3>
+      </div>
+          <div class="card"
+        onclick="showModal('Puding','https://avatars.mds.yandex.net/i?id=4562240cab1d16313425b4562dc3c42a494fecdf-5436653-images-thumbs&n=13','10 000 so‘m','1 l','')">
+        <img src="https://avatars.mds.yandex.net/i?id=4562240cab1d16313425b4562dc3c42a494fecdf-5436653-images-thumbs&n=13" alt="Puding">
+        <h3>Puding</h3>
+      </div>
+      </div>
+    </div>
+  </section>
+
+
+  <div id="modal" class="modal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()">×</button>
+      <img id="modal-img" src="" alt="">
+      <h3 id="modal-title"></h3>
+      <p><b>Narxi:</b> <span id="modal-price"></span></p>
+      <p><b>O‘lchami:</b> <span id="modal-size"></span></p>
+      <p><b>Tarkibi:</b> <span id="modal-desc"></span></p>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+
+</html>
